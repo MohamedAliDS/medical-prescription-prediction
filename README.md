@@ -230,16 +230,7 @@ Binary Prediction (Prescriber/Non-Prescriber)
 - [ ] Create PowerBI dashboard
 - [ ] A/B test with field team
 
----
 
-## 📞 Contact
-
-- 🌐 Portfolio: [yourwebsite.com](https://yourwebsite.com)
-- 💼 LinkedIn: [Your Profile](https://linkedin.com/in/yourprofile)
-- 📧 Email: your.email@example.com
-- 🐙 GitHub: [@yourusername](https://github.com/yourusername)
-
----
 
 ## 📄 License
 
