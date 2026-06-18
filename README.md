@@ -210,16 +210,7 @@ Binary Prediction (Prescriber/Non-Prescriber)
 
 ---
 
-## 🎓 What You'll Learn
 
-- Ensemble learning (Stacking)
-- Feature engineering & selection
-- Data visualization best practices
-- Model evaluation & business metrics
-- Production ML code organization
-- GitHub portfolio best practices
-
----
 
 ## 🔮 Future Improvements
 
