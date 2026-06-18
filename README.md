@@ -212,17 +212,6 @@ Binary Prediction (Prescriber/Non-Prescriber)
 
 
 
-## 🔮 Future Improvements
-
-- [ ] Collect more data (1000+ samples)
-- [ ] Add temporal features
-- [ ] Implement SHAP explanability
-- [ ] Deploy to Streamlit/Flask
-- [ ] Create PowerBI dashboard
-- [ ] A/B test with field team
-
-
-
 ## 📄 License
 
 This project is licensed under the MIT License - see [LICENSE](LICENSE) file.
